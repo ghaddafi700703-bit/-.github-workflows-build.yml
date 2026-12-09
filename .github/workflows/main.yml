@@ -1,4 +1,7 @@
-workflow_dispatch:
+name: Build Refrigeration App APK
+
+on:
+  workflow_dispatch:
   push:
     branches:
       - main
